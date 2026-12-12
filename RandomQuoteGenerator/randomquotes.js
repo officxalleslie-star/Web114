@@ -58,12 +58,12 @@ function changeCardColor() {
   quoteCardEl.style.backgroundColor = cardColors[colorIndex];
 }
 
-// This loops throught quotes when the page loads 
+// This loops quotes into the console when the page loads 
 for (let i = 0; i < quoteList.length; i++) {
   console.log(`Quote ${i + 1}: ${quoteList[i].text}`);
 }
 
-// two event listeners 
+// two buttons with its own event listeners so the quotes and card colors are seperated.
 newQuoteBtn.addEventListener("click", renderRandomQuote);
 colorBtn.addEventListener("click", changeCardColor);
 
